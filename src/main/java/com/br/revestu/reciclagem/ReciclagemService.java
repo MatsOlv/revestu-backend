@@ -12,7 +12,4 @@ public class ReciclagemService {
 
     public Reciclagem salvar (Reciclagem reciclagem) {
         return reciclagemRepository.save(reciclagem);}
-
-    public List<Reciclagem> listaTodasReciclagtem () {return ReciclagemRepository.findAll();}
-
 }
